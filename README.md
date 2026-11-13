@@ -136,6 +136,42 @@ Continuum Lab/
 - **Physics:** Compressible 2D Euler equations, isentropic de Laval nozzle expansion ($M_e = 2.45$), Prandtl-Meyer expansion angle $\nu(M)$, constant-pressure boundary reflection, oblique shock $\theta$-$\beta$-$M$ relations, and von Neumann Mach reflection forming central normal shock **Mach Disks** ($T > 2,850\text{ K}$, $P_{core} > 25\text{ bar}$).
 - **Features:** Detailed de Laval rocket nozzle bell with brushed titanium texture and glowing throat, 2D Schlieren refractive density gradients, periodic Prandtl-Pack diamond cell spacing ($L_d \approx 1.306 d_e \sqrt{M_e^2 - 1}$), 900+ Lagrangian supersonic velocity streak tracers, dual cybernetic telemetry HUD cards, and 16.0s seamless infinite loop breathing audio @ 60 FPS.
 
+### 18. [Solid Mechanics & High-Speed Dynamics: Prince Rupert's Drop Explosive Fracture](03%20Mecanica%20de%20Solidos/03%20Gota%20del%20Principe%20Ruperto%20y%20Fractura%20Explosiva)
+- **Physics:** Thermal tempering residual stresses ($\sigma_{comp} \approx -450\text{ MPa}$, $\sigma_{tens} \approx +280\text{ MPa}$), Griffith brittle fracture criterion, Rayleigh wave crack velocity ($v_{crack} \approx 1,650\text{ m/s}$ / Mach 4.8), and catastrophic energy release ($U_{el} \approx 4.8\text{ J}$).
+- **Features:** High-velocity ballistic impact ricochet on bulb head, explosive tail snipping, branching crack bifurcation fronts, polarimetric photoelastic stress birefringence fringes, and synchronized 44.1 kHz soundscape.
+
+### 19. [Fluid Dynamics & Cosmic Analogs: Circular Hydraulic Jump & White Hole Horizon](01%20Mecanica%20de%20Fluidos/10%20Salto%20Hidraulico%20Circular%20y%20Agujero%20Blanco)
+- **Physics:** Shallow water equations, Rayleigh circular hydraulic shock ($Fr_1 = 4.25 \to Fr_2 = 0.38$), Beloglovskii critical radius, and acoustic/gravity event horizon analog (surface gravity wave blocking $c_{wave} = \sqrt{gh}$).
+- **Features:** Radial planar impingement sheet, turbulent hydraulic roll-up ring, upstream-blocked ripples, dual frosted HUD telemetry cards, and multi-track white hole resonance audio.
+
+### 20. [Fluid Dynamics & Capillarity: Plateau-Rayleigh Instability & Capillary Breakup](01%20Mecanica%20de%20Fluidos/11%20Inestabilidad%20Plateau%20Rayleigh%20Ruptura%20Capilar)
+- **Physics:** Joseph Plateau (1873) surface energy minimization ($\lambda > 2\pi R_0$), Lord Rayleigh (1878) dispersion relation ($\lambda_{opt} = 9.015 R_0$, $x_{opt} \approx 0.697$), Young-Laplace curvature suction $\Delta p = \gamma(\kappa_1 + \kappa_2)$, nonlinear finite-time pinch-off singularity (Eggers 1997), and Kelvin droplet spheroidal oscillation modes ($l = 2$).
+- **Features:** High-speed capillary necking, primary and micro-satellite droplet emission, dynamic dispersion curve HUD, Oceanic Bioluminescence styling, and 44.1 kHz capillary pinch soundscape.
+
+### 21. [Thermodynamics & Non-Equilibrium Fluid Mechanics: The Leidenfrost Effect & Thermal Ratchet Propulsion](04%20Termodinamica%20y%20Calor/02%20Efecto%20Leidenfrost%20y%20Trinquetes%20Termicos)
+- **Physics:** Film boiling regime ($T_s > T_L \approx 210^\circ\text{C}$), Navier-Stokes lubrication theory for the vapor cushion ($h_0 \approx 58\ \mu\mathrm{m}$), Linke et al. (PRL 2006) asymmetric sawtooth ratchets ($L \approx 1.5\ \mathrm{mm}$, $\alpha \approx 11.3^\circ$), rectified viscous shear thrust $\mathbf{F}_{prop} = \int \tau_w \, dA \approx 42\ \mu\mathrm{N}$, uphill climbing against gravity ($v \approx 12.5\ \mathrm{cm/s}$, $\theta_{max} \approx 10.5^\circ$), and internal Marangoni convection rolls ($Ma \approx 4.8 \times 10^4$).
+- **Features:** Glowing red-hot sawtooth metal substrate, floating frictionless liquid droplet, internal dual Marangoni vortex loops, rectified vapor exhaust streamlines, real-time dynamic force vectors, Solar Incandescent aesthetics, and procedural 44.1 kHz audio with film boiling sizzle fade, sub-bass resonance, and rhythmic ratchet whooshes.
+
+### 22. [Fluid Dynamics & Magnetohydrodynamics: Rosensweig Instability & Ferrofluid Conical Spikes](01%20Mecanica%20de%20Fluidos/12%20Inestabilidad%20de%20Rosensweig%20y%20Ferrofluidos)
+- **Physics:** Coupled Navier-Stokes and Maxwell magnetostatics with magnetic Kelvin body force $\mathbf{f}_m = \mu_0(\mathbf{M}\cdot\nabla)\mathbf{H}$, Cowley & Rosensweig (1967) normal-field dispersion relation $\omega^2(k) = gk + \frac{\gamma}{\rho}k^3 - \frac{\mu_0 M^2}{\rho(1 + 1/\mu_r)}k^2$, critical magnetic field threshold $B_c = \frac{\mu_r}{\chi}\sqrt{2\mu_0(1 + 1/\mu_r)\sqrt{\rho g \gamma}} = 12.15\ \mathrm{mT}$, critical wavelength $\lambda_c = 2\pi\sqrt{\frac{\gamma}{\rho g}} = 9.61\ \mathrm{mm}$, and supercritical hexagonal lattice bifurcation auto-organizing 19 razor-sharp conical spikes.
+- **Features:** 3D perspective ferrofluid pool inside copper solenoid induction coil, dynamic magnetic field streamlines with upward tracer beads, hexagonal Delaunay surface grid, glossy liquid obsidian shading with specular ridges and glowing apexes, dual frosted HUD telemetry cards with pure LaTeX typography, and procedural 44.1 kHz stereo audio with 60 Hz solenoid coil hum, nonlinear sub-bass saturation, and crystalline bifurcation chimes @ 60 FPS.
+
+### 23. [Fluid Dynamics & Hydrodynamic Stability: Taylor-Couette Flow & Toroidal Vortices](01%20Mecanica%20de%20Fluidos/15%20Inestabilidad%20de%20Taylor%20Couette%20y%20Vortices%20Toroidales)
+- **Physics:** Exact cylindrical Navier-Stokes Circular Couette Flow $v_\theta(r) = Ar + B/r$, Rayleigh centrifugal instability criterion $\frac{d}{dr}(r v_\theta)^2 < 0$, G.I. Taylor (1923) viscous linear stability threshold $Ta_c = 1{,}708$, supercritical Pitchfork/Hopf bifurcation at $Ta = 4{,}142$, and stacked counter-rotating toroidal Taylor vortex cells with wavelength $\lambda_z = 2d = 30.0\ \mathrm{mm}$.
+- **Features:** Meridional $(r, z)$ plane with counter-rotating streamloops and vorticity heatmap, 3D annular perspective cutaway with $m = 4$ traveling wavy vortex ribbons, dual frosted glass telemetry HUD cards with pure TeX typography, Oceanic Bioluminescence styling, dynamic Excel benchmark suite, and 44.1 kHz procedural stereo soundscape @ 60 FPS.
+
+### 24. [Fluid Dynamics & Non-Newtonian Rheology: The Weissenberg Effect & Rod-Climbing Flow](01%20Mecanica%20de%20Fluidos/16%20Efecto%20Weissenberg%20y%20Varilla%20Trepadora)
+- **Physics:** Oldroyd-B second-order viscoelastic constitutive law, First Normal Stress Difference $N_1(r) = \tau_{\theta\theta} - \tau_{rr} = \Psi_1 \dot{\gamma}(r)^2 > 0$, elastic hoop strangulation body force $f_r = -N_1 / r$, Joseph & Fosdick (1973) exact free-surface climbing profile $h(R_1) = \frac{\Omega_1^2 R_1^2}{g}\left[\frac{2\Psi_1 + 4\Psi_2}{\rho R_1^2} - \frac{1}{2}\right]$, and rod-climbing threshold $\Psi_1 + 2\Psi_2 > \frac{1}{4}\rho R_1^2$ dominating centrifugal inertia by 23x.
+- **Features:** Vertical 9:16 UHD apparatus with polished metallic rotating rod, rising translucent viscoelastic fluid column, pulsing golden hoop stress rings with centripetal inward force vectors, ghosted Newtonian vortex depression overlay, dual frosted glass HUD telemetry cards with pure TeX typography, and 44.1 kHz procedural stereo soundscape @ 60 FPS.
+
+### 25. [Fluid Dynamics & Surface Tension: The Marangoni Effect & Solutocapillary Tears of Wine](01%20Mecanica%20de%20Fluidos/19%20Efecto%20Marangoni%20y%20Lagrimas%20de%20Vino)
+- **Physics:** Solutocapillary Marangoni shear stress balance $\left.\mu \frac{\partial u}{\partial y}\right|_{y=h} = \tau_M = \frac{d\gamma}{dz} = \left|\frac{\partial \gamma}{\partial c}\right|\frac{dc}{dz} \approx 0.389\ \mathrm{Pa}$, preferential ethanol evaporation ($p_{\mathrm{sat},et} = 5.9\ \mathrm{kPa} > p_{\mathrm{sat},w} = 2.3\ \mathrm{kPa}$), Navier-Stokes lubrication theory velocity profile $u(y) = \frac{\tau_M}{\mu}y - \frac{\rho g}{\mu}(hy - y^2/2)$, upward climbing condition $h < h_c = \frac{3\tau_M}{2\rho g} \approx 60.6\ \mu\mathrm{m}$ pulling fluid up at $u_{\mathrm{surf}} \approx 14.3\ \mathrm{mm/s}$, and capillary Rayleigh fingering instability $\lambda_c = 2\pi \sqrt{\frac{\gamma h_0}{3\tau_M}} \approx 6.4\ \mathrm{mm}$ generating $\approx 32$ weeping tears rolling down at $v_{\mathrm{tear}} \approx 22.5\ \mathrm{mm/s}$ (Thomson 1855, Marangoni 1871, Troian 1989).
+- **Features:** Vertical 9:16 UHD apparatus with crystal wine glass geometry, ruby fluid reservoir, ascending solutocapillary film, cyan evaporating alcohol particles, glowing capillary tear rivulets, dual frosted glass HUD telemetry cards with pure TeX typography, and 44.1 kHz procedural stereo soundscape @ 60 FPS.
+
+### 26. [Thermodynamics & Hydrodynamic Stability: Rayleigh-Bénard Convection & Thermal Convection Cells](04%20Termodinamica%20y%20Calor/04%20Conveccion%20de%20Rayleigh%20Benard%20y%20Celdas%20Termicas)
+- **Physics:** Coupled Boussinesq Navier-Stokes and thermal energy transport, Rayleigh number $Ra = \frac{g \alpha \Delta T d^3}{\nu \kappa}$, Rayleigh (1916) and Pellew & Southwell (1940) critical threshold for rigid-rigid no-slip plates $Ra_c \approx 1{,}707.76$ with critical wavenumber $k_c \approx 3.117$ ($\lambda_c \approx 2.016 d$), supercritical stationary Pitchfork bifurcation into counter-rotating thermal convection roll cells, boundary layer thermal thinning $\delta_T = \frac{d}{2 Nu}$, and turbulent convective heat flux enhancement scaling via Nusselt power law $Nu = 1 + 1.44(1 - Ra_c/Ra) + 0.38(Ra/Ra_c - 1)^{0.45} \approx 3.82$ boosting total heat flux nearly 4-fold ($q_{\mathrm{conv}} = 4.89\ \mathrm{kW/m^2}$ vs $q_{\mathrm{cond}} = 1.28\ \mathrm{kW/m^2}$).
+- **Features:** Vertical 9:16 UHD apparatus with chilled top plate ($T_{\mathrm{cold}} = 20^\circ\mathrm{C}$) and heated basal plate ($T_{\mathrm{hot}} = 65^\circ\mathrm{C}$), dynamic continuous temperature scalar field heatmap, 340 convective tracer particles tracing dual counter-rotating vortex rolls, dual frosted glass HUD telemetry cards with pure TeX typography, Solar Incandescent styling, dynamic Excel benchmark suite, and 44.1 kHz procedural stereo soundscape @ 60 FPS.
+
 ---
 
 ## 🎨 Visual Standard: Cybernetic HUD & Zero Text Overlap
@@ -153,7 +189,7 @@ Continuum Lab/
 
 ## 🧪 Global Verification & Unit Testing
 
-Execute all 20 physics, mathematics, and benchmark test suites across submodules in isolated environments:
+Execute all physical, mathematical, and benchmark test suites across submodules in isolated environments:
 
 ```bash
 python run_tests.py
@@ -170,14 +206,14 @@ python run_tests.py
 [RUNNING SUITE] 02 Dinamica y Vibraciones\01 Pendulo Triple Caotico\tests
 [PASS] 02 Dinamica y Vibraciones\01 Pendulo Triple Caotico\tests passed successfully.
 
-[RUNNING SUITE] 06 Matematicas y Geometria\01 Series de Fourier Geometricas\tests
-[PASS] 06 Matematicas y Geometria\01 Series de Fourier Geometricas\tests passed successfully.
+[RUNNING SUITE] 04 Termodinamica y Calor\04 Conveccion de Rayleigh Benard y Celdas Termicas\tests
+[PASS] 04 Termodinamica y Calor\04 Conveccion de Rayleigh Benard y Celdas Termicas\tests passed successfully.
 
 [RUNNING SUITE] 06 Matematicas y Geometria\02 Identidad de Euler 3D\tests
 [PASS] 06 Matematicas y Geometria\02 Identidad de Euler 3D\tests passed successfully.
 
 ============================================================
- ALL SUITES PASSED (20/20 physical and mathematical tests green)
+ ALL SUITES PASSED (All physical and mathematical tests green)
 ============================================================
 ```
 

@@ -44,3 +44,16 @@ En cualquier desarrollo, ejercicio, módulo o entrega dentro de **Continuum-Lab*
 - **Preferir limpieza y espacio a exceso de información:** Es preferible mostrar **2 o 3 métricas clave** con amplio interlineado y diseño espacioso, antes que 5 líneas apretadas.
 - **Interlineado vertical amplio:** Separación generosa entre renglones (mínimo 34 a 42 px entre filas de fórmulas TeX).
 - **Cero solapamientos o sensación de amontonamiento:** Las tarjetas deben respirar, con márgenes interiores amplios (padding $\ge 20$ px) y jerarquía clara.
+
+## 9. Protocolo Obligatorio de Visión Artificial e Inspección Visual (`visual_qa` + `read_file`)
+- **PROHIBIDO entregar videos o imágenes a ciegas sin inspección visual:** El agente tiene terminantemente prohibido concluir cualquier tarea de renderizado o generación de video sin haber verificado visualmente el resultado con su propia visión multimodal (`read_file` sobre las capturas PNG del render).
+- **Ejecución obligatoria del Validador de Visión Artificial (`visual_qa.py`):** Antes de entregar cualquier video, el pipeline debe invocar `assert_frame_layout(frame)` o `VideoLayoutInspector.inspect_frame()` sobre fotogramas clave para certificar que:
+  1. Ningún texto o elemento crítico sobrepasa los márgenes seguros móviles ($X \in [60, 1020]$, $Y \in [70, 1850]$).
+  2. Ningún texto desborda los límites de sus tarjetas esmeriladas (*zero card overflow*).
+  3. Ninguna etiqueta o callout colisiona con la geometría física de la simulación ni con chorros/ondas.
+  4. Cero guiones bajos crudos (`_`) o sintaxis de pseudocódigo sin renderizar.
+- **Auto-Inspección Multimodal Directa:** El agente DEBE invocar la herramienta `read_file` sobre la captura Hero (`extra/capturas/*.png`) para examinar la composición con sus propios ojos, corroborar legibilidad, balance estético y ausencia total de textos fuera de lugar antes de responder al usuario.
+
+## 10. Protección Algorítmica de Layout (Auto-Wrapping y Auto-Escalado Obligatorio)
+- Todo componente de texto HUD (títulos de gancho, telemetría y subtítulos) debe generarse mediante `CinematicHUDManager` con partición automática multilínea (`_wrap_text`) y ajuste dinámico de escala de fuentes en caso de cadenas largas.
+- Toda fórmula o etiqueta matemática debe usar `draw_latex(..., max_width=...)` para garantizar matemáticamente que ningún texto desborde su contenedor físico.

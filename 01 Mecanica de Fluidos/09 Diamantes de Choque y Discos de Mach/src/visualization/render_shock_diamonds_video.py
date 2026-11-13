@@ -257,52 +257,53 @@ class MasterShockDiamondsRenderer:
             flare = cv2.GaussianBlur(flare, (35, 35), 0)
             cv2.add(shock_layer, flare, dst=shock_layer)
 
-            # Publication-grade LaTeX Callout on first cell (Zero Raw Strings)
-            if n == 0:
-                mach_lbl1 = r"$\mathbf{Disco\ de\ Mach}$" if self.lang == "ES" else r"$\mathbf{Mach\ Disk}$"
-                mach_lbl2 = r"$M < 1.0 \quad T > 2{,}850\ \mathrm{K}$"
-                callout_x = int(cx + disk_r + 24)
-                
-                # Dark frosted backplate for razor-sharp legibility over expansion rays
-                cv2.rectangle(
-                    shock_layer,
-                    (callout_x - 8, y_disk - 30),
-                    (callout_x + 248, y_disk + 30),
-                    (12, 10, 16),
-                    -1
-                )
-                cv2.rectangle(
-                    shock_layer,
-                    (callout_x - 8, y_disk - 30),
-                    (callout_x + 248, y_disk + 30),
-                    (80, 70, 90),
-                    1,
-                    cv2.LINE_AA
-                )
-                
-                draw_latex(
-                    canvas_bgr=shock_layer,
-                    latex_str=mach_lbl1,
-                    x=callout_x + 6,
-                    y=y_disk - 15,
-                    fontsize=14,
-                    color="#FFD166",
-                    anchor="mid_left"
-                )
-                draw_latex(
-                    canvas_bgr=shock_layer,
-                    latex_str=mach_lbl2,
-                    x=callout_x + 6,
-                    y=y_disk + 11,
-                    fontsize=12,
-                    color="#FFFFFF",
-                    anchor="mid_left"
-                )
-                cv2.line(shock_layer, (int(cx + disk_r + 4), y_disk), (callout_x - 8, y_disk), (255, 230, 150), 2, cv2.LINE_AA)
-                cv2.circle(shock_layer, (int(cx + disk_r + 4), y_disk), 3, (255, 255, 255), -1)
-
         # Merge shock layer with bloom
         cv2.add(img_bgr, shock_layer, dst=img_bgr)
+
+        # Publication-grade LaTeX Callout on first cell (drawn directly on canvas with frosted background)
+        first_disk_r = int(st["mach_disk_radius"] * 250.0)
+        first_disk_r = max(8, min(first_disk_r, 48))
+        first_y_disk = int(y_exit + cell_len_px * 0.50)
+        callout_x = int(cx + first_disk_r + 32)
+        callout_w = 235
+        callout_h = 56
+
+        draw_frosted_card(
+            img_bgr,
+            x=callout_x,
+            y=first_y_disk - 28,
+            width=callout_w,
+            height=callout_h,
+            corner_radius=8,
+            border_color_hex="#FFD166",
+            border_width=1,
+            opacity=0.92,
+            card_bg_rgb=(14, 12, 18)
+        )
+        mach_lbl1 = r"$\mathbf{Disco\ de\ Mach}$" if self.lang == "ES" else r"$\mathbf{Mach\ Disk}$"
+        mach_lbl2 = r"$M < 1.0 \quad T > 2{,}850\ \mathrm{K}$"
+        draw_latex(
+            canvas_bgr=img_bgr,
+            latex_str=mach_lbl1,
+            x=callout_x + 12,
+            y=first_y_disk - 13,
+            fontsize=13,
+            color="#FFD166",
+            anchor="mid_left",
+            max_width=callout_w - 24
+        )
+        draw_latex(
+            canvas_bgr=img_bgr,
+            latex_str=mach_lbl2,
+            x=callout_x + 12,
+            y=first_y_disk + 13,
+            fontsize=11,
+            color="#FFFFFF",
+            anchor="mid_left",
+            max_width=callout_w - 24
+        )
+        cv2.line(img_bgr, (int(cx + first_disk_r + 4), first_y_disk), (callout_x, first_y_disk), (255, 230, 150), 2, cv2.LINE_AA)
+        cv2.circle(img_bgr, (int(cx + first_disk_r + 4), first_y_disk), 3, (255, 255, 255), -1)
 
     def _update_and_draw_particles(self, img_bgr: np.ndarray, dt: float, st: Dict[str, Any]):
         """Animates 900+ supersonic Lagrangian tracer particles streaming down the plume."""
@@ -353,7 +354,7 @@ class MasterShockDiamondsRenderer:
         theta_val = f"{st['theta_deg']:.1f}"
         t_core_val = f"{int(round(st['T_mach_disk_core']/50.0)*50):,}"
 
-        # Card Left: Rocket Chamber & Flow Properties (X: 50 to 470, Y: 175 to 370)
+        # Card Left: Rocket Chamber & Flow Properties (X: 60 to 450, Y: 175 to 365)
         title_l = "TELEMETRÍA DE CÁMARA" if self.lang == "ES" else "CHAMBER TELEMETRY"
         metrics_l = [
             (r"p_0", rf"{p0_val}\ \mathrm{{MPa}}"),
@@ -364,16 +365,16 @@ class MasterShockDiamondsRenderer:
         ]
         self.hud.draw_telemetry_card(
             canvas_bgr=frame_bgr,
-            x=50,
+            x=60,
             y=175,
-            width=420,
-            height=195,
+            width=390,
+            height=190,
             title=title_l,
             metrics=metrics_l,
             accent_color_hex="#FF9F1C"
         )
 
-        # Card Right: Shock Wave Dynamics & Mach Disk (X: 610 to 1030, Y: 175 to 370)
+        # Card Right: Shock Wave Dynamics & Mach Disk (X: 630 to 1020, Y: 175 to 365)
         title_r = "DINÁMICA DE CHOQUE" if self.lang == "ES" else "SHOCK DYNAMICS"
         metrics_r = [
             (r"L_d", rf"{ld_val}\ \mathrm{{m}}"),
@@ -384,10 +385,10 @@ class MasterShockDiamondsRenderer:
         ]
         self.hud.draw_telemetry_card(
             canvas_bgr=frame_bgr,
-            x=610,
+            x=630,
             y=175,
-            width=420,
-            height=195,
+            width=390,
+            height=190,
             title=title_r,
             metrics=metrics_r,
             accent_color_hex="#FFD166"
