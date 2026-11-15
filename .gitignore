@@ -7,6 +7,7 @@ __pycache__/
 # Virtual Environments
 venv/
 .venv/
+.venv_tts/
 env/
 ENV/
 
@@ -58,3 +59,6 @@ logo.svg
 .idea/
 Thumbs.db
 Desktop.ini
+
+# Graphify local knowledge graph
+graphify-out/
