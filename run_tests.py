@@ -40,6 +40,7 @@ TEST_SUITES = [
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "05 Mecanismo Peaucellier Lipkin" / "tests",
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "06 Problema de los Tres Cuerpos Caotico" / "tests",
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "07 Atractor de Lorenz y Efecto Mariposa 3D" / "tests",
+    PROJECT_ROOT / "02 Dinamica y Vibraciones" / "08 Engranaje Planetario y Transmision Epicicloidal" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "01 Placas de Chladni y Resonancia Acustica" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "02 Pandeo No Lineal y Elastica de Euler" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "03 Gota del Principe Ruperto y Fractura Explosiva" / "tests",
