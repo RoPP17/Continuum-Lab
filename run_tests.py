@@ -46,6 +46,7 @@ TEST_SUITES = [
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "10 Sistema de Frenos ABS y Deslizamiento" / "tests",
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "11 Amortiguador Hidraulico y Suspension" / "tests",
     PROJECT_ROOT / "02 Dinamica y Vibraciones" / "12 Transmision Manual y Sincronizador" / "tests",
+    PROJECT_ROOT / "02 Dinamica y Vibraciones" / "13 Agujero Negro y Lente Gravitacional" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "01 Placas de Chladni y Resonancia Acustica" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "02 Pandeo No Lineal y Elastica de Euler" / "tests",
     PROJECT_ROOT / "03 Mecanica de Solidos" / "03 Gota del Principe Ruperto y Fractura Explosiva" / "tests",
@@ -61,6 +62,7 @@ TEST_SUITES = [
     PROJECT_ROOT / "06 Matematicas y Geometria" / "01 Series de Fourier Geometricas" / "tests",
     PROJECT_ROOT / "06 Matematicas y Geometria" / "02 Identidad de Euler 3D" / "tests",
     PROJECT_ROOT / "06 Matematicas y Geometria" / "03 Curva Braquistocrona" / "tests",
+    PROJECT_ROOT / "06 Matematicas y Geometria" / "04 Patrones de Turing y Morfogenesis" / "tests",
     PROJECT_ROOT / "Skills e Instrucciones" / "skill_continuum_cinematic_video" / "tests",
 ]
 
